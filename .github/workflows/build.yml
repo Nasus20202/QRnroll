@@ -11,7 +11,7 @@ on:
 jobs:
   test:
     name: Lint & Test
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     permissions:
       contents: read
       pull-requests: write # Required for coverage PR comments
@@ -84,7 +84,7 @@ jobs:
   build-and-push:
     name: Build & Push
     needs: test
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     permissions:
       contents: read
       packages: write
